@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IA Generativa vs IA Tradicional</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(90deg, #4f46e5, #7c3aed);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      animation: fadeInDown 1s ease;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      animation: fadeInUp 1s ease;
+    }
+
+    nav {
+      background-color: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav li {
+      margin: 10px 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #4f46e5;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #7c3aed;
+      border-bottom: 2px solid #7c3aed;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #4f46e5;
+      margin-bottom: 15px;
+      font-size: 1.8rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      font-size: 1rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #eef2ff;
+      color: #4f46e5;
+    }
+
+    tr:hover {
+      background-color: #f9fafb;
+    }
+
+    ul {
+      margin-left: 20px;
+      line-height: 1.7;
+    }
+
+    footer {
+      background: #4f46e5;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Inteligência Artificial Generativa</h1>
+    <p>Entenda o que é e como se diferencia da IA tradicional</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#oque-e">O que é</a></li>
+      <li><a href="#diferenca">Diferenças</a></li>
+      <li><a href="#exemplos">Exemplos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <section id="inicio">
+    <img src="https://cdn.pixabay.com/photo/2023/03/08/18/08/ai-7837354_1280.jpg" alt="Imagem de Inteligência Artificial">
+  </section>
+
+  <section id="oque-e">
+    <h2>O que é Inteligência Artificial Generativa?</h2>
+    <p>
+      A <strong>Inteligência Artificial Generativa (IA Generativa)</strong> é uma tecnologia capaz de <strong>criar novos conteúdos</strong>, como textos, imagens, músicas e até códigos, com base em padrões aprendidos a partir de grandes volumes de dados.
+    </p>
+    <p>
+      Em vez de apenas reconhecer padrões, como faz a IA tradicional, a IA generativa é capaz de <strong>imaginar e gerar</strong> informações inéditas e criativas.
+    </p>
+    <img src="https://cdn.pixabay.com/photo/2022/09/29/11/31/ai-7485697_1280.jpg" alt="Rede neural representando IA generativa">
+  </section>
+
+  <section id="diferenca">
+    <h2>Diferença entre IA Tradicional e IA Generativa</h2>
+    <table>
+      <tr>
+        <th>IA Tradicional</th>
+        <th>IA Generativa</th>
+      </tr>
+      <tr>
+        <td>Analisa dados e toma decisões baseadas em regras e padrões.</td>
+        <td>Gera novos conteúdos criativos e originais a partir de dados.</td>
+      </tr>
+      <tr>
+        <td>Foca em prever, classificar ou recomendar.</td>
+        <td>Foca em criar, imaginar e inovar.</td>
+      </tr>
+      <tr>
+        <td>Usada em reconhecimento facial, diagnósticos e detecção de fraudes.</td>
+        <td>Usada em geração de textos, imagens, música e design.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="exemplos">
+    <h2>Exemplos de Aplicação</h2>
+    <ul>
+      <li><strong>Chatbots inteligentes</strong> como o ChatGPT, que geram respostas naturais e criativas.</li>
+      <li><strong>Geradores de imagens</strong> como o DALL·E e Midjourney.</li>
+      <li><strong>Assistentes de programação</strong> como o GitHub Copilot.</li>
+      <li><strong>Ferramentas musicais e artísticas</strong> que compõem canções ou criam pinturas digitais.</li>
+    </ul>
+    <img src="https://cdn.pixabay.com/photo/2022/10/23/18/39/artificial-intelligence-7541900_1280.jpg" alt="Exemplo de uso da IA generativa">
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Quer saber mais sobre IA Generativa? Envie um e-mail para: <strong>fermiano2025@gmail.com</strong></p>
+  </section>
+
+  <footer>
+    <p>© 2025 - Site educativo sobre Inteligência Artificial Generativa</p>
+  </footer>
+</body>
+</html>
+<div style="text-align:center; margin-top:20px;">
+  <a href="https://seulinkdecompra.com" 
+     style="background:#4f46e5; color:white; padding:15px 25px; 
+            border-radius:8px; text-decoration:none; font-weight:bold;">
+     💳 Comprar curso agora
+  </a>:<section id="comprar" style="text-align:center; margin:60px 0;">
+  <h2 style="color:#4f46e5; font-size:1.8rem;">Adquira o Curso Completo</h2>
+  <p style="font-size:1.2rem;">Aprenda tudo sobre Inteligência Artificial Generativa com aulas práticas e certificado.</p>
+
+  <div style="background:#eef2ff; display:inline-block; padding:30px 40px; border-radius:12px; margin-top:20px;">
+    <h3 style="font-size:1.5rem; margin-bottom:10px;">💰 Valor: <strong>R$ 200,00 </strong></h3>
+    <p style="margin-bottom:10px;">Pague via Pix usando a chave abaixo:</p>
+
+    <div style="background:white; padding:10px 20px; border-radius:8px; border:1px solid #ccc; display:inline-block;">
+      <strong>Chave Pix:CPF 459.742.208-03</strong>  
+      <span style="color:#4f46e5;">fermiano2025@gmail.com</span>
+    </div>
+
+    <p style="margin-top:15px;">Depois do pagamento, envie o comprovante para nosso WhatsApp55+ 1699376-6627</p>
+    <a href="https://wa.me/5599999999999" target="_blank"
+       style="background:#4f46e5; color:white; padding:12px 20px; border-radius:8px; text-decoration:none; font-weight:bold;">
+       📲 Enviar comprovante
+    </a>
+  </div>
+</section>
